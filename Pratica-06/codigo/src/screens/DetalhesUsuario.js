@@ -1,0 +1,1 @@
+import React from"react";import{View,Text,Button}from"react-native";export default function DetalhesUsuario({route,navigation}){return <View><Text>Bem-vindo, {route.params?.nomeUsuario}!</Text><Button title="Voltar" onPress={()=>navigation.goBack()}/></View>}

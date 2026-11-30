@@ -1,0 +1,1 @@
+import React from"react";import{View,Text,Button}from"react-native";import useAuth from"../hooks/useAuth";export default function Home(){const{usuario,logout}=useAuth();return <View><Text>Área privada: {usuario?.email}</Text><Button title="Sair" onPress={logout}/></View>}
