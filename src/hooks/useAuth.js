@@ -1,0 +1,1 @@
+import{useContext}from"react";import{AuthContext}from"../contexts/AuthContext";export default function useAuth(){const c=useContext(AuthContext);if(!c)throw new Error("useAuth requer AuthProvider");return c}
